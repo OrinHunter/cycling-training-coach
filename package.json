@@ -1,0 +1,42 @@
+{
+  "name": "cycling-training-coach",
+  "version": "1.0.0",
+  "description": "骑行训练教练 Agent Skill（三书合一深度知识库）：训练计划、功率与负荷数据分析、课程设计，可联动 OTM（ONELAP）。",
+  "type": "module",
+  "bin": {
+    "cycling-training-coach": "bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "SKILL.md",
+    "references",
+    "scripts",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "prepublishOnly": "npm test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "skill",
+    "cycling",
+    "training",
+    "ftp",
+    "otm",
+    "onelap"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OrinHunter/cycling-training-coach.git"
+  },
+  "homepage": "https://github.com/OrinHunter/cycling-training-coach#readme",
+  "bugs": {
+    "url": "https://github.com/OrinHunter/cycling-training-coach/issues"
+  }
+}
