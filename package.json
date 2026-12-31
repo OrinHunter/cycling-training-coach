@@ -1,7 +1,7 @@
 {
   "name": "cycling-training-coach",
-  "version": "1.0.0",
-  "description": "骑行训练教练 Agent Skill（三书合一深度知识库）：训练计划、功率与负荷数据分析、课程设计，可联动 OTM（ONELAP）。",
+  "version": "2.0.0",
+  "description": "骑行训练教练 Agent Skill（三书合一 + Garmin 中国区结构化计划逆向）：训练计划、功率与负荷数据分析、课程设计，可联动 OTM（ONELAP）。",
   "type": "module",
   "bin": {
     "cycling-training-coach": "bin/cli.js"
@@ -27,6 +27,7 @@
     "skill",
     "cycling",
     "training",
+    "garmin",
     "ftp",
     "otm",
     "onelap"

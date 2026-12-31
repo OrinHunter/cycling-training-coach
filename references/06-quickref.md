@@ -174,3 +174,18 @@
 
 - 目标 240 W 时：甜区 211-223 W、阈值 218-252 W、VO2max 254-288 W。
 - OTM 的 `calculateWorkoutIF` 与书里的 IF/TSS 口径一致，可用于校验新课程：TSS = (秒 × NP × IF) ÷ (FTP × 3600) × 100。
+
+## 13. Garmin 结构化骑行计划（ITP）速查
+
+> 实测自佳明中国账号（2026-12-30，40 个 ITP 骑行计划）；详细课程模板、周模板与复用分析见 `07-garmin-structured-plans.md`。
+
+| 项目 | 数值 |
+|---|---|
+| 阶段骨架 | 22 周 = Base(P1) 8 + Build(P2) 8 + Peak(P3) 6；每阶段可独立，Power / HeartRate 两版 |
+| 减量周 | 8 周阶段 W4、W8；6 周阶段 W5/W6（W6 普遍）；减量幅度约 40-58% |
+| 测试周 | W1 必有（FitnessTest）；P1/P2 在 W5 复测；部分 P1 在 W2 另测 |
+| 强度分布 Z1..Z7 | Beginner 14/67/4/11/3/0/0；Intermediate 11/77/2/8/2/0/0；Advanced 8/80/3/7/2/0/0 |
+| 课次/时长 | Beginner 3.6 次/周、73 min/课；Intermediate 4.6、88；Advanced 5.6、95 |
+| 实测课程 | 阈值 4×5m Z4、节奏 5×5m Z3(休3m)、力量 4×5m@60rpm(休2m)、VO2 3 组×4×(1m Z5+1m Z1)、冲坡 5×(30s Z6+2m Z5+3m Z1)、Zone2 60-120m |
+| 复用 | 40 个计划去重后仅 27 套内容；Advanced/Intermediate/Beginner 的 P1 多项目完全共用课表 |
+

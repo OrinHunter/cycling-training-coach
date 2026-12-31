@@ -2,6 +2,7 @@
 
 > 综合三本书的课程结构，强度一律用 `%FTP` 表达；可换算为 %LTHR 或 RPE（见 `06-quickref.md`）。
 > 所有参数均可在 `01/02/03` 的课表章节回查；OTM 中的时长 / IF / TSS 必须由 OTM 计算（`calculateWorkoutIF`），不自填。
+> Garmin ITP 结构化计划的实测课程模板（热身 ramp、阈值/节奏/VO2/力量/测试课、长距离 Z2）见 `07-garmin-structured-plans.md` §5，可按本文件 schema 转成 OTM 课程。
 
 ## 1. 编排通则
 

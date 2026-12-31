@@ -105,6 +105,7 @@ python3 scripts/training_math.py pmc --csv daily.csv --tail 14            # CTL 
 | `references/04-planning-playbook.md` | 排计划操作手册（含调整规则与输出模板） |
 | `references/05-workout-library.md` | 统一课程库 + 周微循环模板 + OTM 课程 JSON 写法 |
 | `references/06-quickref.md` | 三书合并速查 |
+| `references/07-garmin-structured-plans.md` | Garmin 中国区 ITP 结构化骑行计划实测逆向：22 周骨架（8+8+6）、周模板、强度分布、课程模板、跨项目复用、提取口径 |
 | `scripts/training_math.py` | 区间换算、FTP、TSS、EF、漂移、VAM、PMC 计算（仅标准库） |
 | `bin/cli.js` | `npx` 安装器（零依赖，Node ≥ 18） |
 | `package.json` | npm 包定义：`bin` 入口 + `files` 发布白名单 |
@@ -134,6 +135,7 @@ git push --follow-tags
 ## 版本
 
 - **v1.0**：首个公开版本。三书合一知识库（6 份参考笔记 + 1 个计算脚本 + SKILL.md 工作流）；新增 npm 包与 `npx` 安装器。
+- **v2.0**：新增 `07-garmin-structured-plans.md`（Garmin 中国区 ITP 结构化骑行计划实测逆向：22 周骨架 8+8+6、级别周模板、Z2 主导强度分布、实测课程模板、跨项目复用、提取口径），并在 SKILL.md 工作流/速查/口径差异与 05/06 中加入引用；npm 包版本同步 2.0.0。
 
 ## 说明
 
